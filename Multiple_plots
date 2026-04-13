@@ -1,0 +1,18 @@
+import matplotlib.pyplot as plt
+
+fig, axs = plt.subplots(2, 2)
+
+axs[0, 0].plot([1,2,3], [4,5,6])
+axs[0, 0].set_title("Line")
+
+axs[0, 1].scatter([1,2,3], [4,5,6])
+axs[0, 1].set_title("Scatter")
+
+axs[1, 0].bar([1,2,3], [4,5,6])
+axs[1, 0].set_title("Bar")
+
+axs[1, 1].hist([1,2,2,3,3,3])
+axs[1, 1].set_title("Histogram")
+
+plt.tight_layout()
+plt.show()

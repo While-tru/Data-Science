@@ -1,0 +1,9 @@
+import matplotlib.pyplot as plt
+
+plt.plot([1,2,3,4], [10,20,25,30], label="Line 1")
+plt.plot([1,2,3,4], [30,25,20,15], label="Line 2")
+
+plt.legend(loc='upper left')
+plt.title("Legend Example")
+
+plt.show()
